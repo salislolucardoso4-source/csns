@@ -154,15 +154,15 @@
             <h2 class="text-3xl font-extrabold text-[#f97316]">Our Vision and Mission</h2>
             <div class="flex gap-4 items-start bg-white rounded-2xl p-5 border border-blue-100">
                 <span class="w-8 h-8 rounded-full bg-[#f97316] text-white font-bold text-sm flex items-center justify-center shrink-0">1</span>
-                <div><h4 class="font-bold text-slate-900">Vision</h4><p class="text-sm text-slate-600 mt-1">Menjadi mitra teknologi informasi, jaringan, dan perangkat lunak paling tepercaya di kawasan regional untuk transformasi digital berkelanjutan.</p></div>
+                <div><h4 class="font-bold text-slate-900">Vision</h4><p class="text-sm text-slate-600 mt-1">To be the most trusted regional partner in information technology, enterprise networking, and software engineering for sustainable digital transformation.</p></div>
             </div>
             <div class="flex gap-4 items-start bg-white rounded-2xl p-5 border border-blue-100">
                 <span class="w-8 h-8 rounded-full bg-[#f97316] text-white font-bold text-sm flex items-center justify-center shrink-0">2</span>
-                <div><h4 class="font-bold text-slate-900">Mission</h4><p class="text-sm text-slate-600 mt-1">Menghadirkan solusi software custom, infrastruktur jaringan berstandar enterprise, pengadaan hardware resmi, serta konsultasi IT yang aman dan terukur.</p></div>
+                <div><h4 class="font-bold text-slate-900">Mission</h4><p class="text-sm text-slate-600 mt-1">To deliver custom software solutions, enterprise-grade network infrastructure, official IT hardware procurement, and strategic IT consulting with measurable results.</p></div>
             </div>
             <div class="flex gap-4 items-start bg-white rounded-2xl p-5 border border-blue-100">
                 <span class="w-8 h-8 rounded-full bg-[#f97316] text-white font-bold text-sm flex items-center justify-center shrink-0">3</span>
-                <div><h4 class="font-bold text-slate-900">Goals</h4><p class="text-sm text-slate-600 mt-1">Memberikan uptime 99.98%, SLA dukungan 24/7, dan efisiensi operasional nyata bagi setiap klien korporasi maupun instansi.</p></div>
+                <div><h4 class="font-bold text-slate-900">Goals</h4><p class="text-sm text-slate-600 mt-1">Achieve 99.98% infrastructure uptime, responsive 24/7 SLA support, and tangible operational efficiency for every corporate and government client.</p></div>
             </div>
         </div>
     </div>
@@ -198,19 +198,19 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-4">
             <h2 class="text-3xl sm:text-4xl font-extrabold text-[#f97316]">Core Values</h2>
-            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Prinsip kerja utama {{ $companyName }} dalam setiap proyek rekayasa perangkat lunak, jaringan, dan konsultasi.</p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">The core principles guiding {{ $companyName }} across every software engineering, networking, and IT consulting engagement.</p>
             <a href="{{ route('front.consultation') }}" class="mt-6 inline-flex px-5 py-3 rounded-xl bg-[#f97316] hover:bg-[#ea580c] text-white text-xs font-bold shadow transition">
                 Get Started Now
             </a>
         </div>
         <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
             @foreach([
-                ['Security First', 'Setiap arsitektur sistem & jaringan dibangun dengan standar keamanan tinggi.'],
-                ['Reliability & SLA', 'Komitmen uptime 99.98% dan dukungan teknis responsif.'],
-                ['Innovation', 'Mengadopsi stack modern (Laravel 12 + Go Fiber, MikroTik/Cisco).'],
-                ['Transparency', 'Penawaran B2B jelas, bergaransi resmi, dan tanpa biaya tersembunyi.'],
-                ['Client-Centric', 'Solusi disesuaikan dengan proses bisnis nyata perusahaan Anda.'],
-                ['Continuous Excellence', 'Dokumentasi rapi, transfer knowledge, dan maintenance berkelanjutan.'],
+                ['Security First', 'Every system and network architecture is engineered with enterprise-grade security standards.'],
+                ['Reliability & SLA', 'Committed to 99.98% uptime and rapid technical support response times.'],
+                ['Innovation', 'Adopting modern, high-performance stacks (Laravel 12 + Go Fiber, MikroTik/Cisco).'],
+                ['Transparency', 'Clear B2B quotations, official distributor warranties, and zero hidden fees.'],
+                ['Client-Centric', 'Tailored solutions aligned with your real operational workflows and business goals.'],
+                ['Continuous Excellence', 'Complete documentation, team knowledge transfer, and ongoing maintenance.'],
             ] as [$vTitle, $vDesc])
                 <div class="flex gap-3 items-start bg-white rounded-xl p-4 border border-orange-100">
                     <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
@@ -260,7 +260,7 @@
         <div class="max-w-xl">
             <span class="px-3 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-bold uppercase">Get In Touch</span>
             <h2 class="mt-3 text-3xl font-extrabold">Want to talk to an expert?</h2>
-            <p class="mt-2 text-sm text-slate-300">Konsultasikan kebutuhan arsitektur jaringan, software custom, atau pengadaan perangkat IT bersama tim spesialis kami.</p>
+            <p class="mt-2 text-sm text-slate-300">Consult with our specialists on network architecture, custom software development, or enterprise IT hardware procurement.</p>
         </div>
         <div class="flex flex-wrap gap-3 shrink-0">
             <a href="{{ route('front.consultation') }}" class="px-6 py-3.5 rounded-xl bg-[#f97316] hover:bg-[#ea580c] text-white font-bold text-sm transition">Contact Us</a>
@@ -304,7 +304,7 @@
         <div>
             <p class="text-[#f97316] font-bold text-xs uppercase tracking-widest">Newsletter</p>
             <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Subscribe to our newsletter</h2>
-            <p class="text-xs text-slate-600 mt-1">Dapatkan info promo pengadaan IT, rilis aplikasi terbaru, dan artikel keamanan jaringan.</p>
+            <p class="text-xs text-slate-600 mt-1">Receive IT procurement promos, new software releases, and enterprise cybersecurity insights.</p>
         </div>
         <div class="w-full lg:w-auto">
             @if(session('newsletter_success'))

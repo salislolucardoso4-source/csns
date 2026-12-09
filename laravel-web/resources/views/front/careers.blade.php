@@ -6,7 +6,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <p class="text-[#f97316] font-bold text-xs uppercase tracking-widest">Career</p>
         <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Open Positions &amp; Career Listing</h1>
-        <p class="mt-2 text-sm text-slate-600">Bergabunglah bersama tim engineering, networking, dan sales enterprise kami.</p>
+        <p class="mt-2 text-sm text-slate-600">Join our software engineering, network infrastructure, and enterprise sales team.</p>
     </div>
 </section>
 
@@ -23,7 +23,7 @@
             </a>
         </div>
     @empty
-        <p class="text-slate-500 text-sm">Belum ada lowongan terbuka saat ini.</p>
+        <p class="text-slate-500 text-sm">No open positions at the moment.</p>
     @endforelse
 </section>
 @endsection

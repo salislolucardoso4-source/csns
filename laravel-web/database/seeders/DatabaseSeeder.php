@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             MenuSeeder::class,
             DummyDataSeeder::class,
             FullDummyDataSeeder::class,
+            EnglishContentSeeder::class,
         ]);
     }
 }

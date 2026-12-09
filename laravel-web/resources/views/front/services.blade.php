@@ -6,7 +6,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <p class="text-[#f97316] font-bold text-xs uppercase tracking-widest">Company / Services</p>
         <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Our Services (5 Core Pillars)</h1>
-        <p class="mt-2 text-sm text-slate-600 max-w-2xl">Solusi end-to-end mulai dari Software Development, Network Engineering, IT Supplies, Ready-to-Use Software, hingga IT Consultant.</p>
+        <p class="mt-2 text-sm text-slate-600 max-w-2xl">End-to-end enterprise solutions covering Software Development, Network Engineering, IT Supplies, Ready-to-Use Software, and IT Consulting.</p>
     </div>
 </section>
 

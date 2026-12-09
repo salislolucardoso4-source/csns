@@ -27,12 +27,12 @@
                 });
                 const json = await res.json();
                 if (!res.ok) {
-                    this.errorMsg = json.message || 'Validasi gagal, periksa kembali isian Anda.';
+                    this.errorMsg = json.message || 'Validation failed. Please review your input.';
                     return;
                 }
                 this.successCode = json.data.reference_code;
             } catch {
-                this.errorMsg = 'Gagal terhubung ke Go API Server.';
+                this.errorMsg = 'Unable to connect to the API server.';
             } finally {
                 this.submitting = false;
             }
@@ -41,9 +41,9 @@
 
     <template x-if="successCode">
         <div class="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
-            <h2 class="text-lg font-bold">Permintaan Konsultasi Terkirim!</h2>
-            <p class="mt-2 text-sm">Kode Referensi: <span class="font-mono font-bold" x-text="successCode"></span></p>
-            <p class="mt-1 text-sm">Tim kami akan menghubungi Anda maksimal 1x24 jam kerja.</p>
+            <h2 class="text-lg font-bold">Consultation Request Submitted!</h2>
+            <p class="mt-2 text-sm">Reference Code: <span class="font-mono font-bold" x-text="successCode"></span></p>
+            <p class="mt-1 text-sm">Our team will contact you within 1 business day.</p>
         </div>
     </template>
 
@@ -61,17 +61,17 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <input type="text" x-model="form.customer_name" required placeholder="Nama Lengkap *" class="rounded-xl border border-slate-300 px-3 py-2.5">
-            <input type="text" x-model="form.company_name" placeholder="Nama Perusahaan / Instansi" class="rounded-xl border border-slate-300 px-3 py-2.5">
+            <input type="text" x-model="form.customer_name" required placeholder="Full Name *" class="rounded-xl border border-slate-300 px-3 py-2.5">
+            <input type="text" x-model="form.company_name" placeholder="Company / Organization" class="rounded-xl border border-slate-300 px-3 py-2.5">
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <input type="email" x-model="form.email" required placeholder="Email Kantor *" class="rounded-xl border border-slate-300 px-3 py-2.5">
-            <input type="text" x-model="form.phone_whatsapp" required placeholder="WhatsApp (628...) *" class="rounded-xl border border-slate-300 px-3 py-2.5">
+            <input type="email" x-model="form.email" required placeholder="Work Email *" class="rounded-xl border border-slate-300 px-3 py-2.5">
+            <input type="text" x-model="form.phone_whatsapp" required placeholder="WhatsApp Number *" class="rounded-xl border border-slate-300 px-3 py-2.5">
         </div>
 
-        <input type="text" x-model="form.budget_range" placeholder="Estimasi Anggaran (misal: 25 - 50 Juta)" class="w-full rounded-xl border border-slate-300 px-3 py-2.5">
-        <textarea x-model="form.message" required rows="4" placeholder="Ceritakan kebutuhan sistem, infrastruktur, atau perangkat yang Anda cari *" class="w-full rounded-xl border border-slate-300 px-3 py-2.5"></textarea>
+        <input type="text" x-model="form.budget_range" placeholder="Estimated Budget (e.g. $2,000 - $5,000)" class="w-full rounded-xl border border-slate-300 px-3 py-2.5">
+        <textarea x-model="form.message" required rows="4" placeholder="Tell us about your software, networking, or IT hardware requirements *" class="w-full rounded-xl border border-slate-300 px-3 py-2.5"></textarea>
 
         <button type="submit" :disabled="submitting" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#06b6d4] to-[#2563eb] hover:from-[#22d3ee] hover:to-[#3b82f6] text-white font-semibold transition disabled:opacity-50">
             <span x-text="submitting ? '{{ __('app.consult.submitting') }}' : '{{ __('app.consult.submit') }}'"></span>

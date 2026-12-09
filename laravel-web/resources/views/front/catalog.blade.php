@@ -37,8 +37,8 @@
     </div>
 
     <div class="flex justify-between items-center mb-4 text-sm text-slate-600">
-        <span x-text="`Menampilkan ${products.length} dari ${meta.total} produk`"></span>
-        <span x-show="loading" class="text-cyan-600 font-medium">Memuat dari Go API...</span>
+        <span x-text="`Showing ${products.length} of ${meta.total} products`"></span>
+        <span x-show="loading" class="text-cyan-600 font-medium">Loading from Go API...</span>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -58,7 +58,7 @@
                             <p class="text-lg font-extrabold text-slate-900" x-text="item.show_price ? formatRp(item.discount_price || item.price) : 'Custom Quote'"></p>
                             <p class="text-xs text-slate-400" x-text="item.billing_cycle || ''"></p>
                         </div>
-                        <a :href="`/katalog/${item.slug}`" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-cyan-600 text-white text-xs font-semibold transition">Spesifikasi</a>
+                        <a :href="`/products/${item.slug}`" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-cyan-600 text-white text-xs font-semibold transition">Specs</a>
                     </div>
                 </div>
             </div>
@@ -67,7 +67,7 @@
 
     <div x-show="meta.total_pages > 1" class="mt-10 flex justify-center gap-2">
         <button @click="fetchProducts(meta.page - 1)" :disabled="meta.page <= 1" class="px-4 py-2 rounded-lg border border-slate-300 text-sm disabled:opacity-40">← Prev</button>
-        <span class="px-4 py-2 text-sm font-semibold" x-text="`Hal ${meta.page} / ${meta.total_pages}`"></span>
+        <span class="px-4 py-2 text-sm font-semibold" x-text="`Page ${meta.page} / ${meta.total_pages}`"></span>
         <button @click="fetchProducts(meta.page + 1)" :disabled="meta.page >= meta.total_pages" class="px-4 py-2 rounded-lg border border-slate-300 text-sm disabled:opacity-40">Next →</button>
     </div>
 </div>

@@ -6,7 +6,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <p class="text-[#f97316] font-bold text-xs uppercase tracking-widest">Company / Team</p>
         <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Meet Our Expert Team</h1>
-        <p class="mt-2 text-sm text-slate-600">Tim engineer, solutions architect, dan konsultan IT berpengalaman.</p>
+        <p class="mt-2 text-sm text-slate-600">Experienced software engineers, network specialists, solutions architects, and IT consultants.</p>
     </div>
 </section>
 

@@ -12,7 +12,7 @@
         <p class="mt-4 text-slate-300 max-w-2xl leading-relaxed">{{ $service->short_description }}</p>
         <div class="mt-7">
             <a href="{{ route('front.consultation') }}" class="px-6 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm transition">
-                Jadwalkan Konsultasi Layanan Ini
+                Schedule Consultation for This Service
             </a>
         </div>
     </div>
@@ -21,14 +21,14 @@
 <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-12">
     @if($service->description)
         <div class="prose max-w-none text-slate-700 leading-relaxed">
-            <h2 class="text-2xl font-bold text-slate-900 mb-3">Tentang Layanan</h2>
+            <h2 class="text-2xl font-bold text-slate-900 mb-3">About This Service</h2>
             <p>{{ $service->description }}</p>
         </div>
     @endif
 
     @if($service->workflow)
         <div>
-            <h2 class="text-2xl font-bold text-slate-900 mb-6">Alur Kerja Implementasi</h2>
+            <h2 class="text-2xl font-bold text-slate-900 mb-6">Implementation Workflow</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                 @foreach($service->workflow as $step)
                     <div class="rounded-2xl border border-slate-200 p-5 bg-white">
@@ -45,7 +45,7 @@
 
     @if($service->deliverables)
         <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6">
-            <h2 class="text-xl font-bold text-slate-900 mb-4">Deliverables &amp; Jaminan</h2>
+            <h2 class="text-xl font-bold text-slate-900 mb-4">Deliverables &amp; Guarantees</h2>
             <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
                 @foreach($service->deliverables as $item)
                     <li class="flex items-center gap-2"><span class="text-cyan-600 font-bold">✓</span> {{ $item }}</li>
