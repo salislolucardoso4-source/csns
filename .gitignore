@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+laravel-web/.env
+go-api/.env
+
+# Dependencies & Build Artifacts
+laravel-web/vendor/
+laravel-web/node_modules/
+laravel-web/public/build/
+laravel-web/public/hot
+laravel-web/public/storage
+laravel-web/bootstrap/cache/*.php
+laravel-web/storage/framework/cache/data/*
+laravel-web/storage/framework/sessions/*
+laravel-web/storage/framework/views/*
+laravel-web/storage/logs/*.log
+laravel-web/database/*.sqlite
+
+# Go Binaries
+go-api/*.exe
+go-api/server
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
