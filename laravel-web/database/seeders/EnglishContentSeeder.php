@@ -264,5 +264,25 @@ class EnglishContentSeeder extends Seeder
                     'updated_at' => $now,
                 ]);
         }
+
+        // Normalize seeded .webp thumbnail paths to .jpg (matching bundled storage/app/public/*.jpg assets)
+        foreach (['products', 'services', 'portfolios'] as $table) {
+            DB::table($table)
+                ->where('thumbnail', 'like', '%.webp')
+                ->update([
+                    'thumbnail' => DB::raw("REPLACE(thumbnail, '.webp', '.jpg')"),
+                    'updated_at' => $now,
+                ]);
+        }
+
+        // Ensure company branding & transparent logo are active
+        DB::table('settings')->updateOrInsert(
+            ['key' => 'company_name'],
+            ['value' => 'Networking Specialist', 'group' => 'general', 'updated_at' => $now]
+        );
+        DB::table('settings')->updateOrInsert(
+            ['key' => 'company_logo'],
+            ['value' => 'settings/company-logo.png', 'group' => 'general', 'updated_at' => $now]
+        );
     }
 }

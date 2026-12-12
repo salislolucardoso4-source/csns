@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Route;
 Route::prefix('v1')->group(function () {
     Route::get('/products', [PublicApiController::class, 'products']);
     Route::get('/products/{slug}', [PublicApiController::class, 'productShow']);
+    Route::get('/categories', [PublicApiController::class, 'categories']);
     Route::get('/product-categories', [PublicApiController::class, 'categories']);
     Route::get('/services', [PublicApiController::class, 'services']);
     Route::get('/services/{slug}', [PublicApiController::class, 'serviceShow']);
