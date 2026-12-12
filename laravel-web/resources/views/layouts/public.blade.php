@@ -27,7 +27,7 @@
     </style>
     <script>
         window.APP_CONFIG = {
-            goApiUrl: @json(config('services.go_api.base_url', 'http://localhost:8080/api/v1')),
+            goApiUrl: @json(config('services.go_api.base_url', '/api/v1')),
             whatsapp: @json($whatsappNumber),
         };
     </script>

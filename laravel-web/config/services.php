@@ -36,7 +36,7 @@ return [
     ],
 
     'go_api' => [
-        'base_url' => env('GO_API_BASE_URL', 'http://127.0.0.1:8080/api/v1'),
+        'base_url' => env('GO_API_BASE_URL', '/api/v1'),
     ],
 
     'company' => [
